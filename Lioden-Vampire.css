@@ -32,39 +32,6 @@
     --body-font: 'Bricolage Grotesque', sans-serif;
 }
 
-/* =========================================
-   VAMPIRE THEME — FONT
-========================================= */
-
-/* Latin Extended */
-@font-face {
-    font-family: "Jim Nightshade";
-    font-style: normal;
-    font-weight: 400;
-    font-display: swap;
-    src: url('https://fonts.gstatic.com/s/jimnightshade/v21/PlIkFlu9Pb08Q8HLM1PxmB0g-NSxXXu6aA.woff2') format('woff2');
-}
-
-/* Latin */
-@font-face {
-    font-family: "Jim Nightshade";
-    font-style: normal;
-    font-weight: 400;
-    font-display: swap;
-    src: url('https://fonts.gstatic.com/s/jimnightshade/v21/PlIkFlu9Pb08Q8HLM1PxmB0g-NS_XXs.woff2') format('woff2');
-}
-
-/* ================================
-   VAMPIRE THEME — GLOBAL FONT FIX
-================================ */
-
-html,
-body,
-body *,
-body *::before,
-body *::after {
-    font-family: "Jim Nightshade", cursive !important;
-}
 /* ================================
    VAMPIRE THEME — BACKGROUND
 ================================ */
